@@ -9,6 +9,6 @@ More information on how to write your own configuration files can be found here:
 
 For installing, building and running ebusd, see here: [Getting started](https://github.com/john30/ebusd/wiki/Getting-started)
 
-In order to read data from or send commands to eBUS devices with a running ebusd, you can either use a TCP simple client like "telnet" or "nc" (netcat) or use the ebusd provided client "ebusctl". More information about the ebusd tools can be found here: [Tools](https://github.com/yuhu-/ebusd/wiki/Tools)
+In order to read data from or send commands to eBUS devices with a running ebusd, you can either use a TCP simple client like "telnet" or "nc" (netcat) or use the ebusd provided client "ebusctl". More information about the ebusd tools can be found here: [Tools](https://github.com/john30/ebusd/wiki/Tools)
 
-The documentation of the available commands when talking to ebusd is available here: [Commands](https://github.com/yuhu-/ebusd/wiki/Commands)
+The documentation of the available commands when talking to ebusd is available here: [Commands](https://github.com/john30/ebusd/wiki/Commands)
