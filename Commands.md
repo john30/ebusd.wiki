@@ -11,7 +11,10 @@ read [-v] [-f] [-m SECONDS] [-c CLASS] NAME [FIELD]
   FIELD       only retrieve the single FIELD
 ```
 
-If the configured message contains more than one field and a no particular field was requested, all fields are concatenated with a semicolon character in between.
+If the configured message contains more than one field and a no particular field was requested, all fields are concatenated with a semicolon character in between, so the result in principle looks like this:
+```
+FIELD[;FIELD]*
+```
 
 ## Write
 Write value(s) in a configured message or directly send hex data.
@@ -53,7 +56,7 @@ To start listening:
 ```
 listen
 ```
-To stop listeing:
+To stop listening:
 ```
 listen stop
 ```
@@ -85,7 +88,7 @@ To show the scan result:
 scan result
 ```
 
-The scanning takes a little time depending on the number of queried slaves and the scan configuration (see TODO).
+The scanning takes a little time depending on the number of queried slaves and the scan configuration (see Scan[Configuration#Scan]).
 
 The result could look like e.g. this:
 ```
@@ -118,23 +121,23 @@ log areas AREA[,AREA]*
 
 The possible AREA values are:
 
-* main: primary system messages
-* network: networking subsystem messages
-* bus: bus related messages
-* update: updates of message values found by listeing to the eBUS
-* all: include all areas
+* **main**: primary system messages
+* **network**: networking subsystem messages
+* **bus**: bus related messages
+* **update**: updates of message values found by listeing to the eBUS
+* **all**: include all areas
 
 Set the log level:
 ```
 log level LEVEL
 ```
 
-The possible LEVEL values are:
+The possible LEVEL values are (similar to syslog):
 
-* error: only error messages
-* notice: error and noticeable messages
-* info: error, noticeable and informational messages
-* debug: all messages including debug
+* **error**: only error messages
+* **notice**: error and noticeable messages
+* **info**: error, noticeable and informational messages
+* **debug**: all messages including debug
 
 ## Other
 Toggle logging received/sent raw data:
@@ -152,7 +155,7 @@ Reload the message configration files:
 reload
 ```
 
-Stop the ebusd process:
+Stop the ebusd process (this will probably be removed in a future version of ebusd):
 ```
 stop
 ```
