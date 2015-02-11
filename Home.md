@@ -4,11 +4,11 @@ ebusd is a daemon for handling communication with [eBUS](http://en.wikipedia.org
 
 The eBUS protocol defines 25 master devices plus 203 pure slave devices as well as a broadcast address. Each master also has a dedicated slave address.
 
-The [configuration](https://github.com/john30/ebusd/wiki/Configuration) of ebusd depends a lot on the sent/received messages and their structure. A lot of the bus communication was already identified for some Vaillant heat pumps and associated devices. These configuration files are maintained here: [ebusd-configuration](https://github.com/john30/ebusd-configuration).
-More information on how to write your own configuration files can be found here: [Configuration](https://github.com/john30/ebusd/wiki/Configuration)
+The [configuration](../4.-Configuration) of ebusd depends a lot on the sent/received messages and their structure. A lot of the bus communication was already identified for some Vaillant heat pumps and associated devices. These configuration files are maintained here: [ebusd-configuration](https://github.com/john30/ebusd-configuration).
+More information on how to write your own configuration files can be found here: [Configuration](../4.-Configuration)
 
-For installing, building and running ebusd, see here: [Getting started](https://github.com/john30/ebusd/wiki/Getting-started)
+For installing, building and running ebusd, see here: [Build and install](../1.-Build-and-install)
 
-In order to read data from or send commands to eBUS devices with a running ebusd, you can either use a TCP simple client like "telnet" or "nc" (netcat) or use the ebusd provided client "ebusctl". More information about the ebusd tools can be found here: [Tools](https://github.com/john30/ebusd/wiki/Tools)
+In order to read data from or send commands to eBUS devices with a running ebusd, you can either use a TCP simple client like "telnet" or "nc" (netcat) or use the ebusd provided client "ebusctl". More information about the ebusd tools can be found here: [Tools](../5.-Tools)
 
-The documentation of the available commands when talking to ebusd is available here: [Commands](https://github.com/john30/ebusd/wiki/Commands)
+The documentation of the available commands when talking to ebusd is available here: [Commands](../3.-Commands)
