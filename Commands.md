@@ -88,7 +88,7 @@ To show the scan result:
 scan result
 ```
 
-The scanning takes a little time depending on the number of queried slaves and the scan configuration (see Scan[Configuration#Scan]).
+The scanning takes a little time depending on the number of queried slaves and the scan configuration (see [Scan](Configuration#Scan)).
 
 The result could look like e.g. this:
 ```
