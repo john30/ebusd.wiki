@@ -99,6 +99,7 @@ The result could look like e.g. this:
 ```
 
 The columns are:
+
 * slave address
 * manufacturer name or code
 * device identification
@@ -136,7 +137,7 @@ The possible LEVEL values are:
 * debug: all messages including debug
 
 ## Other
-Toggle logging receieved/sent raw data:
+Toggle logging received/sent raw data:
 ```
 raw
 ```
