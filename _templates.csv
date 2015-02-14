@@ -1,0 +1,6 @@
+#name,type/templates,divider/values,unit,comment
+temp,D2C,,°C,temperature
+sensor,UCH,0=ok;85=circuit;170=cutoff,,sensor status
+tempsensor,temp;sensor,,,
+calibration,D2C,,K,
+
