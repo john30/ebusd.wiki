@@ -1,0 +1,6 @@
+#type,class,name,comment,QQ,ZZ,PBSB,ID,field1,part,type/templates
+*r,ehp,,,,08,B509,0D,,,
+*w,ehp,,,,08,B509,0E,,,
+r1,,brinetemp,,,,,0F00,,,tempsensor
+r;w,,brinetempcal,,,,,CD00,,,calibration
+
