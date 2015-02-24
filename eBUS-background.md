@@ -41,8 +41,6 @@ The individual parts of the broadcast message are:
 6. **data**: COUNT data bytes
 7. CRC: the CRC of all previous bytes
 
-to be continued...
-
 ### Master-Master message
 A Master-Master message is sent from one master to another (wow!). It consists of the same parts as the broadcast message, but adds some further fields:
 
@@ -80,3 +78,6 @@ The individual parts of the master-slave message are:
 10. **s_data**: S_COUNT data bytes (sent by the slave)
 11. S_CRC: the CRC of the slave bytes (sent by the slave)
 12. ACK: the acknowledge from the source master
+
+
+to be continued...
