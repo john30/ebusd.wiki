@@ -28,12 +28,12 @@ Depending on the destination address, the message structure is slightly differen
 ### Broadcast message
 A broadcast message is sent to all devices on the bus and thus there is no direct answer to it. That's why this message is the easiest one. It consists of the following parts:
 
-`master BROADCAST primary secondary COUNT [data] CRC`  
+`source_master BROADCAST primary secondary COUNT [data] CRC`  
 _(**lowercase** stands for relevant data, **UPPERCASE** indicates a constant or values that can be calculated from others)_
 
 The individual parts of the broadcast message are:
 
-1. **master**: the master address
+1. **source_master**: the source master address
 2. BROADCAST: the destination address (the singular broadcast address)
 3. **primary**: the primary command
 4. **secondary**: the secondary command
@@ -44,5 +44,39 @@ The individual parts of the broadcast message are:
 to be continued...
 
 ### Master-Master message
+A Master-Master message is sent from one master to another (wow!). It consists of the same parts as the broadcast message, but adds some further fields:
+
+`source_master destination_master primary secondary COUNT [data] CRC - ACK`  
+_(**lowercase** stands for relevant data, **UPPERCASE** indicates a constant or values that can be calculated from others)_
+
+The individual parts of the master-master message are:
+
+1. **source_master**: the source master address
+2. destination_master: the destination master address
+3. **primary**: the primary command
+4. **secondary**: the secondary command
+5. COUNT: the number of data bytes following
+6. **data**: COUNT data bytes
+7. CRC: the CRC of all previous bytes
+8. ACK: the acknowledge from the destination master
 
 ### Master-Slave message
+The Master-Slave message is the most complicated one, since the addressed slave device is supposed to send a response back on the bus after receiving the master part. It consists of the same parts as the master-mastter message, but again adds some further fields:
+
+`source_master destination_slave primary secondary COUNT [data] CRC - S_ACK S_COUNT [s_data] S_CRC - ACK`  
+_(**lowercase** stands for relevant data, **UPPERCASE** indicates a constant or values that can be calculated from others)_
+
+The individual parts of the master-slave message are:
+
+1. **source_master**: the source master address
+2. destination_slave: the destination slave address
+3. **primary**: the primary command
+4. **secondary**: the secondary command
+5. COUNT: the number of data bytes following
+6. **data**: COUNT data bytes
+7. CRC: the CRC of all previous bytes
+8. S_ACK: the acknowledge from the destination slave
+9. S_COUNT: the number of data bytes following (sent by the slave)
+10. **s_data**: S_COUNT data bytes (sent by the slave)
+11. S_CRC: the CRC of the slave bytes (sent by the slave)
+12. ACK: the acknowledge from the source master
