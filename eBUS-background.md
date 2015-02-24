@@ -23,12 +23,13 @@ The eBUS mainly has two different states: an idle state (when currently no messa
 Once a master has successfully gathered access to the bus, it is supposed to immediately send the message.
 Consequently, a message starts with the master address which is immediately followed by the destination address. The destination can be one of the 25 master addresses, a slave address, or the broadcast address.
 
-Depending on the destination address, the message structure slightly changes.
+Depending on the destination address, the message structure is slightly different.
 
 ### Broadcast message
 A broadcast message is sent to all devices on the bus and thus there is no direct answer to it. That's why this message is the easiest one. It consists of the following parts:
 
-`master BROADCAST primary secondary COUNT [data] CRC`
+`master BROADCAST primary secondary COUNT [data] CRC`  
+_(**lowercase** stands for relevant data, **UPPERCASE** indicates a constant or values that can be calculated from others)_
 
 The individual parts of the broadcast message are:
 
@@ -41,3 +42,7 @@ The individual parts of the broadcast message are:
 7. CRC: the CRC of all previous bytes
 
 to be continued...
+
+### Master-Master message
+
+### Master-Slave message
