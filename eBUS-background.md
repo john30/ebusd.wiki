@@ -70,9 +70,9 @@ The individual parts of the master-slave message are:
 2. destination_slave: the destination slave address
 3. **primary**: the primary command
 4. **secondary**: the secondary command
-5. COUNT: the number of data bytes following
-6. **data**: COUNT data bytes
-7. CRC: the CRC of all previous bytes
+5. M_COUNT: the number of data bytes following
+6. **m_data**: COUNT data bytes
+7. M_CRC: the CRC of all previous bytes
 8. S_ACK: the acknowledge from the destination slave
 9. S_COUNT: the number of data bytes following (sent by the slave)
 10. **s_data**: S_COUNT data bytes (sent by the slave)
