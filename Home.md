@@ -12,6 +12,7 @@ The main features of the daemon are:
  * regularly poll for messages
  * scan for bus participants
  * cache all data
+ * grab unknown messages
  * log messages and problems to a log file
  * dump sent/received bytes to the log file
  * dump received bytes to binary files for later playback/analysis
