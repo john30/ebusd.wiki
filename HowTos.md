@@ -25,3 +25,17 @@ The remainder of the master part of these messages seems to be repeating itself 
 The two different single master data bytes "01" and "0d" could either be used for distinguishing to totally different messages, or just be a value passed to the slave. When looking at the answer from the slave, it seems obvious that this data byte just defines two different messages (as the length of the answer is 9 bytes for the "01" master data and only 5 bytes for the "0d" master data).
 
 Now, the primary command byte "b5" tells us, that these messages are specified by Vaillant and not part of the eBUS standard. Bad luck :)
+
+Lets continue looking at the messages to the one circuit, we know a little bit of: the mixer (slave address "50"). Now it is a good time to check for all the values that we know this circuit is working with. A mixer usually needs to know the following values in order to adjust the mixer position accordingly:
+
+* desired and actual room temperature
+* desired and actual flow temperature
+* return temperature
+* outside temperature
+* operating mode
+
+The desired room temperature in this example is known to be 21 degrees, which is "15" in hex.
+"15" is part of both these messages:
+<pre>1050b5040101 / 09<b><u>15</u></b>0300000081000100
+1050b504010d / 0517007101<b><u>15</u></b></pre>
+
