@@ -39,3 +39,15 @@ The desired room temperature in this example is known to be 21 degrees, which is
 <pre>1050b5040101 / 09<b><u>15</u></b>0300000081000100
 1050b504010d / 0517007101<b><u>15</u></b></pre>
 
+The remaining data of these messages is unclear at this moment. Now you could either start watching these parts for changes over e.g. a whole day, which might give you a hint what it is. Another approach is to change the known values in the user interface for that circuit and watch for changes in these messages.
+
+This way, you can easily find out, that the byte following the desired room temperature in the "1050b5040101" message is different for each operating mode of the mixer.
+
+When converting these findings to a message defintion, it could look like this:
+
+
+| type | circuit | name      | comment | QQ | ZZ | PBSB | ID | field1 | part | type | divider/values | unit | comment       | field2 | part | type | divider/values                | unit | comment        |
+|------|---------|-----------|---------|----|----|------|----|--------|------|------|----------------|------|---------------|--------|------|------|-------------------------------|------|----------------|
+| r    | mixer   | temp_mode |         |    | 50 | B504 | 01 | temp   |      | UCH  |                | °C   | desired temp. | mode   |      | UCH  | 1=on;2=off;3=auto;4=eco;5=low |      | operating mode |
+
+Since is seems to be enough to be just interpret this message when it occurs on the bus, we don't need to care about the unkown remaining bytes. These are just skipped with this message definition.
