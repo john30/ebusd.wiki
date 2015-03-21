@@ -1,0 +1,27 @@
+# Creating new message definition files
+The most tricky part of an ebusd installation are the message definition files. These files enable ebusd to read and write values (instead of just hex nonsense) from/to other devices on the eBUS.
+
+Luckily for some devices we've already decoded a lot of messages. These can be found in the [configuration repository](https://github.com/john30/ebusd-configuration).
+
+Now, when looking at a totally unknown device, the messages have to be decoded manually by guessing their meaning. For this purpose, ebusd supports grabbing unknown messages and reporting them by using the `grab` command.
+
+Let's use an example. We start by sending a simple `grab` command to ebusd so that it starts recording unknown messages. A minute later or so, some messages might already be available. We can check this by simply using the `grab report` which might give us something like this:
+```
+1023b5040101 / 091e0300000006000100
+1023b504010d / 050000008000
+1025b5040101 / 09350300000003000100
+1025b504010d / 050000290135
+1050b5040101 / 09150300000081000100
+1050b504010d / 051700710115
+```
+
+When looking at the master part of these messages, it is clear that all of them were initiated by the master with the address "10". In the eBUS standard documentation, the master "10" is defined to be a heating controller.
+
+The first two diffferent slave addresses "23" and "25" have no dedicated purpose assigned by the eBUS specification. So at the moment we don't know, what these do.
+However, the slave address "50" is supposed to be a mixer unit, so we know at least the purpose of this unit.
+
+The remainder of the master part of these messages seems to be repeating itself as there are only two different remainders: "b5040101" and "b504010d". This leads to the assumption, that both of these messages could have the same purpose no matter which slave was addressed.
+
+The two different single master data bytes "01" and "0d" could either be used for distinguishing to totally different messages, or just be a value passed to the slave. When looking at the answer from the slave, it seems obvious that this data byte just defines two different messages (as the length of the answer is 9 bytes for the "01" master data and only 5 bytes for the "0d" master data).
+
+Now, the primary command byte "b5" tells us, that these messages are specified by Vaillant and not part of the eBUS standard. Bad luck :)
