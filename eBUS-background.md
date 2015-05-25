@@ -131,6 +131,8 @@ Broadcast identification message:
   * BCD: hardware version
   * BCD: hardware revision
 
+The Broadcast identification message might be seen from any master attached to the bus e.g. after powering up the bus.
+
 ## Manufacturer specific extensions
 As the primary and secondary command byte implicitly limit the number of possible messages to around 60000, each manufacturer may define it's own messages by using a designated primary command byte specific for each manufacturer.  
 Some manufacturers chose to include an additional command byte in the master data as to keep a two-byte message ID (i.e. composed of the secondary command and the first master data byte).
