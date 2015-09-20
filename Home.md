@@ -2,7 +2,7 @@
 
 [ebusd](https://github.com/john30/ebusd) is a daemon for handling communication with [eBUS](http://en.wikipedia.org/wiki/EBUS_%28serial_buses%29) devices connected to a 2-wire bus system ("energy bus" used by numerous heating systems).
 
-It is known to run fine on regular PC hardware as well as on smaller devices like Fritzbox and Raspberry Pi.
+It is known to run fine on regular PC hardware as well as on smaller devices like Fritzbox and Raspberry Pi. In order to use it, a [hardware interface](6.-Hardware) is necessary.
 
 ## Features
 The main features of the daemon are:
