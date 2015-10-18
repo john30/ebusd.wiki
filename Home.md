@@ -30,7 +30,7 @@ The command line options of ebusd are explained here: [Run](2.-Run)
 The [configuration](4.-Configuration) of ebusd depends mainly on the sent/received messages and their structure. A lot of the bus communication was already identified for some Vaillant heat pumps and associated devices. These configuration files are maintained here: [ebusd-configuration](https://github.com/john30/ebusd-configuration).  
 More information on how to write your own configuration files can be found here: [Configuration](4.-Configuration)
 
-## Commands
+## Clients and commands
 In order to read data from or send commands to eBUS devices with a running ebusd, you can either use a simple TCP client like "telnet" or "nc" (netcat) and connect to the local port on which ebusd is listening ([8888](2.-Run#daemon-options) by default), or you can use the ebusd provided client [ebusctl](5.-Tools#ebusctl). More information about the ebusd tools can be found here: [Tools](5.-Tools)
 
 The documentation of the available commands offered by the ebusd client interface is available here: [Commands](3.-Commands)
