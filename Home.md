@@ -10,18 +10,20 @@ The main features of the daemon are:
  * actively send messages to and receive answers from the eBUS
  * passively listen to messages sent on the eBUS
  * regularly poll for messages
- * scan for bus participants
  * cache all data
+ * scan for bus participants
+ * parse messages to human readable values by using CSV message configuration files
+ * automatically pick CSV message configuration files by scan result
  * grab unknown messages
  * log messages and problems to a log file
  * dump sent/received bytes to the log file
  * dump received bytes to binary files for later playback/analysis
- * listen for client connections on a dedicated TCP port
+ * listen for client connections on a dedicated TCP port (command line style and/or HTTP)
 
 ## Installation
 For installing and building ebusd from the sources, see here: [Build and install](1.-Build-and-install)
 
-Major releases for Debian i386, amd64, and armhf (Raspberry Pi) will be supplied with installable package files. See the [latest release info](../releases/latest) for downloading such a package.
+Major releases for Debian i386, amd64, and armhf (Raspberry Pi) will be supplied with installable package files. See the [latest release info](https://github.com/john30/ebusd/releases/latest) for downloading such a package.
 
 ## Running
 The command line options of ebusd are explained here: [Run](2.-Run)
@@ -34,3 +36,5 @@ More information on how to write your own configuration files can be found here:
 In order to read data from or send commands to eBUS devices with a running ebusd, you can either use a simple TCP client like "telnet" or "nc" (netcat) and connect to the local port on which ebusd is listening ([8888](2.-Run#daemon-options) by default), or you can use the ebusd provided client [ebusctl](5.-Tools#ebusctl). More information about the ebusd tools can be found here: [Tools](5.-Tools)
 
 The documentation of the available commands offered by the ebusd client interface is available here: [Commands](3.-Commands)
+
+In addition to the command line style client interface, ebusd also supports an HTTP port serving the data in JSON format.
