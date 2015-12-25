@@ -1,0 +1,5 @@
+#type,circuit,name,comment,QQ,ZZ,PBSB,ID,field1,part,type/templates,divider/values,unit,comment,field2,part,type/templates,divider/values,unit,comment
+*r,ehp,,,,08,B509,0D,,,,,,,,,,,,
+*w,ehp,,,,08,B509,0E,,,,,,,,,,,,
+r1,,brinetemp,,,,,0F00,temp,,D2C,,°C,temperature,sensor,,UCH,0=ok;85=circuit;170=cutoff,,sensor status
+r;w,,brinetempcal,,,,,CD00,calibration,,D2C,,K,,,,,,,
