@@ -7,6 +7,7 @@ It is known to run fine on regular PC hardware as well as on smaller devices lik
 ## Features
 The main features of the daemon are:
 
+ * use USB serial, TCP connected, or UDP device
  * actively send messages to and receive answers from the eBUS
  * passively listen to messages sent on the eBUS
  * regularly poll for messages
