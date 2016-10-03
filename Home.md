@@ -1,4 +1,4 @@
-# Welcome to the [ebusd](https://github.com/john30/ebusd) wiki!
+# Welcome to the [ebusd](https://github.com/john30/ebusd) wiki! [![Donate](https://www.paypalobjects.com/en_GB/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5Y52QSKVXLYQG)
 
 [ebusd](https://github.com/john30/ebusd) is a daemon for handling communication with [eBUS](http://en.wikipedia.org/wiki/EBUS_%28serial_buses%29) devices connected to a 2-wire bus system ("energy bus" used by numerous heating systems).
 
