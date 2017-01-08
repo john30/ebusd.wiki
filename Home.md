@@ -19,23 +19,24 @@ The main features of the daemon are:
  * log messages and problems to a log file
  * dump sent/received bytes to a log file
  * dump received bytes to binary files for later playback/analysis
- * listen for client connections on a dedicated TCP port (command line style and/or HTTP)
+ * listen for client connections on dedicated TCP ports ([command line style](3.1.-TCP-client-commands) and/or [HTTP and JSON](3.2.-HTTP-client))
+ * publish all received message data to [MQTT topics](3.3.-MQTT-client) and vice versa
 
-## Installation
+## [Installation](1.-Build-and-install)
 For installing and building ebusd from the sources, see here: [Build and install](1.-Build-and-install)
 
 Major releases for Debian i386, amd64, and armhf (Raspberry Pi) will be supplied with installable package files. See the [latest release info](https://github.com/john30/ebusd/releases/latest) for downloading such a package.
 
-## Running
+## [Running](2.-Run)
 The command line options of ebusd are explained here: [Run](2.-Run)
 
-## Configuration
+## [Configuration](4.-Configuration)
 The [configuration](4.-Configuration) of ebusd depends mainly on the sent/received messages and their structure. A lot of the bus communication was already identified for some Vaillant heat pumps and associated devices. These configuration files are maintained here: [ebusd-configuration](https://github.com/john30/ebusd-configuration).  
 More information on how to write your own configuration files can be found here: [Configuration](4.-Configuration)
 
-## Clients and commands
+## [Clients and commands](3.-Clients-and-commands)
 In order to read data from or send commands to eBUS devices with a running ebusd, you can either use a simple TCP client like "telnet" or "nc" (netcat) and connect to the local port on which ebusd is listening ([8888](2.-Run#daemon-options) by default), or you can use the ebusd provided client [ebusctl](5.-Tools#ebusctl). More information about the ebusd tools can be found here: [Tools](5.-Tools)
 
-The documentation of the available commands offered by the ebusd client interface is available here: [Commands](3.-Commands)
+The documentation of the available commands offered by the ebusd TCP client interface is available here: [TCP client commands](3.1.-TCP-client-commands)
 
-In addition to the command line style client interface, ebusd also supports an HTTP port serving the data in JSON format.
+In addition to the command line style client interface, ebusd also supports an [HTTP port](3.2.-HTTP-client) serving the data in JSON format (read-only) as well as [MQTT publishing and subscription](3.3.-MQTT-client).
