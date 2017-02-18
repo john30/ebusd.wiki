@@ -15,12 +15,14 @@ The main features of the daemon are:
  * scan for bus participants
  * parse messages to human readable values by using CSV message configuration files
  * automatically pick CSV message configuration files by scan result
- * grab unknown messages
+ * grab all messages on the eBUS
  * log messages and problems to a log file
- * dump sent/received bytes to a log file
+ * capture sent/received bytes to a log file as text
  * dump received bytes to binary files for later playback/analysis
- * listen for client connections on dedicated TCP ports ([command line style](3.1.-TCP-client-commands) and/or [HTTP and JSON](3.2.-HTTP-client))
- * publish all received message data to [MQTT topics](3.3.-MQTT-client) and vice versa
+ * listen for client connections on a dedicated TCP port ([command line style](3.1.-TCP-client-commands) and/or [HTTP and JSON](3.2.-HTTP-client))
+ * optionally format messages and data in JSON on dedicated HTTP port
+ * optionally publish received message data to [MQTT topics](3.3.-MQTT-client) and vice versa (if authorized)
+ * optional [ACL](2.-Run#daemon-options) and required [user authentication](3.1.-TCP-client-commands#auth) for access to certain messages
 
 ## [Installation](1.-Build-and-install)
 For installing and building ebusd from the sources, see here: [Build and install](1.-Build-and-install)
