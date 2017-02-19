@@ -5,13 +5,15 @@ Luckily for some devices we've already decoded a lot of messages. These can be f
 
 Now, when looking at a totally unknown device, the messages have to be decoded manually by guessing their meaning. For this purpose, ebusd supports grabbing unknown messages and reporting them by using the `grab` command.
 
+Furthermore, the `grab result decode` command also supports finding the correct data type by emitting all valid values from decoding of each base type in the slave/master data.
+
 Let's use an example. We start by sending a simple `grab` command to ebusd so that it starts recording unknown messages (which is already automatically activated since version 2.1). A minute later or so, some messages might already be available. We can check this by simply using the `grab result` which might give us something like this:
 ```
 1023b5040101 / 091e0300000006000100 = 1
 1023b504010d / 050000008000 = 1
 1025b5040101 / 09350300000003000100 = 10
 1025b504010d / 050000290135 = 10
-1050b5040101 / 0900000081000100 = 6
+1050b5040101 / 09150300000081000100 = 6
 1050b504010d / 051700710115 = 6
 ```
 
