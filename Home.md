@@ -42,3 +42,6 @@ In order to read data from or send commands to eBUS devices with a running ebusd
 The documentation of the available commands offered by the ebusd TCP client interface is available here: [TCP client commands](3.1.-TCP-client-commands)
 
 In addition to the command line style client interface, ebusd also supports an [HTTP port](3.2.-HTTP-client) serving the data in JSON format (read-only) as well as [MQTT publishing and subscription](3.3.-MQTT-client).
+
+## [Integration](7.-Integrations)
+See the [dedicated page for a list of possible integrations with other tools/frameworks](7.-Integrations).
