@@ -9,3 +9,6 @@ enable_uart=1
 ```
 
 Secondly, tell ebusd to wait for an extra 20ms by adding the `--latency=20000` option into `/etc/default/ebusd`, and change the serial device to `/dev/ttyAMA0`.
+
+KK:
+could you please add a simple wiring description or picture ?
