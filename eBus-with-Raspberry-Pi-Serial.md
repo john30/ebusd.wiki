@@ -10,5 +10,7 @@ enable_uart=1
 
 Secondly, tell ebusd to wait for an extra 20ms by adding the `--latency=20000` option into `/etc/default/ebusd`, and change the serial device to `/dev/ttyAMA0`.
 
-KK:
-could you please add a simple wiring description or picture ?
+For more details on using the GPIO UART and pin layout, see the following links:
+- https://www.raspberrypi.org/documentation/configuration/uart.md
+- https://www.raspberrypi.org/documentation/usage/gpio/README.md
+- https://www.raspberrypi.org/documentation/usage/gpio-plus-and-raspi2/README.md
