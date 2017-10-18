@@ -18,6 +18,11 @@ The receipe looks like that:
 - if that byte is your own master address, you won!
 - otherwise: start over again
 
+In order to make that work, the master addresses are designed in a special way:  
+The two half bytes (upper and lower 4 bits) always have to contain a consecutive number of 1 bits starting from the lowest one, i.e. 0000, 0001, 0011, 0111, or 1111.  
+Now, when another master with a different address is sending it's own address at the same time, only the one with lesser number of 1 bits is going to win the arbitration process (because a 0 bit will lead to a lower voltage seen on the line) and continue sending the rest of it's message.  
+Consequently, master addresses with lesser number of 1 bits have a higher priority: Master address 0x00 has the highest priority and 0xff has the lowest.
+
 ## Bus state
 The eBUS mainly has two different states: an idle state (when currently no message is sent), and an active state (when a message transfer is in progress).  
 In the idle state, a so called SYNchronisation symbol generator repeatedly sends a SYN symbol on the bus in a certain interval. This is necessary for all participants to know, when access to the bus is granted (see the previous chapter).
