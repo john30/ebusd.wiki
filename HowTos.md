@@ -23,7 +23,7 @@ Here, QQ is the source address, ZZ is the destination address, PBSB is the prima
 
 When looking at the master part of these messages (everything in front of the slash), it is clear that all of them were initiated by the master with the address "10". In the eBUS standard documentation, the master "10" is defined to be a heating controller.
 
-The first two diffferent slave addresses "23" and "25" have no dedicated purpose assigned by the eBUS specification. So at the moment we don't know, what these do.
+The first two different slave addresses "23" and "25" have no dedicated purpose assigned by the eBUS specification. So at the moment we don't know, what these do.
 However, the slave address "50" is supposed to be a mixer unit, so we know at least the purpose of this unit.
 
 The remainder of the master part of these messages seems to be repeating itself as there are only two different remainders: "b5040101" and "b504010d". This leads to the assumption, that both of these messages could have the same purpose no matter which slave was addressed.
@@ -55,9 +55,9 @@ When converting these findings to a message defintion, it could look like this:
 |------|---------|-----------|---------|----|----|------|----|--------|------|------|----------------|------|---------------|--------|------|------|-------------------------------|------|----------------|
 | r    | mixer   | temp_mode |         |    | 50 | B504 | 01 | temp   |      | UCH  |                | °C   | desired temp. | mode   |      | UCH  | 1=on;2=off;3=auto;4=eco;5=low |      | operating mode |
 
-Since it seems to be enough to just interpret this message when it occurs on the bus and as this is a "read" kind of message anyway, we don't need to care about the unkown remaining bytes. These are just skipped with this message definition.
+Since it seems to be enough to just interpret this message when it occurs on the bus and as this is a "read" kind of message anyway, we don't need to care about the unknown remaining bytes. These are just skipped with this message definition.
 
-Actually, the same information can easily be found for the other two slave addresses. So we can just use the message defintion for all of these slaves, as the message structure is the same due to identical lengths and the same fields at identical positions.
+Actually, the same information can easily be found for the other two slave addresses. So we can just use the message definition for all of these slaves, as the message structure is the same due to identical lengths and the same fields at identical positions.
 
 The only thing left we need to find out is the circuit types for the two other slaves. Again, from known values in the installation, it can easily be found out that the slave "25" is the hot water circuit (since the temperature field value "35" indicates 53 degrees). The remaining slave "23" seems to be the circulation circuit (found out by switching it on and off in the controller user interface).
 
