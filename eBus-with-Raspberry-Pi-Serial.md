@@ -8,9 +8,9 @@ dtoverlay=pi3-disable-bt
 enable_uart=1
 ```
 
-Secondly, tell ebusd to wait for an extra 20ms by adding the `--latency=20000` option into `/etc/default/ebusd`, and change the serial device to `/dev/ttyAMA0`.
+Secondly, tell ebusd to wait for an extra 20ms by adding the `--latency=20` option into `/etc/default/ebusd`, and change the serial device to `/dev/ttyAMA0`.
 
-Note: On Raspberry Pi 4 try with `--latency=60000` as the 20ms value seems to be not enough.
+Note: On Raspberry Pi 4 try with `--latency=60` as the 20ms value seems to be not enough.
 
 Note: Since wiring info is not complete please note that eBus has a working voltage of 0-20V as stated on https://en.wikipedia.org/wiki/EBUS_(serial_buses). Whereas the RPi works on 3.3V. Therefore for wiring a voltage divider or tranceiver is required. It would be nice if the orginal author could elaborate exactly how he wired his Pi zero W to an eBus device
 
