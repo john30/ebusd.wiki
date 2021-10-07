@@ -12,7 +12,7 @@ Secondly, tell ebusd to wait for an extra 20ms by adding the `--latency=20` opti
 
 Note: On Raspberry Pi 4 try with `--latency=60` as the 20ms value seems to be not enough.
 
-Note: Since wiring info is not complete please note that eBus has a working voltage of 0-20V as stated on https://en.wikipedia.org/wiki/EBUS_(serial_buses). Whereas the RPi works on 3.3V. Therefore for wiring a voltage divider or tranceiver is required. It would be nice if the orginal author could elaborate exactly how he wired his Pi zero W to an eBus device
+Note: Since wiring info is not complete please note that eBus has a working voltage of 0-20V as stated on https://en.wikipedia.org/wiki/EBUS_(serial_buses). Whereas the RPi works on 3.3V. Therefore for wiring a voltage divider or transceiver is required. It would be nice if the original author could elaborate exactly how he wired his Pi zero W to an eBus device
 
 For more details on using the GPIO UART and pin layout, see the following links:
 - https://www.raspberrypi.org/documentation/configuration/uart.md
