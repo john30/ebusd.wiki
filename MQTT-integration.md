@@ -118,7 +118,8 @@ message on the hub in the `event.properties.application.circuit` and `event.prop
 this can be used for further message routing in Azure.
 
 Alternatively, ebusd supports moving the circuit and message name to the payload by removing "%name" from the topic, i.e.
-use `--mqtttopic 'devices/<DEVICENAME>/messages/events/$.ct=application%%2Fjson'` instead.
+use `--mqtttopic 'devices/<DEVICENAME>/messages/events/$.ct=application%%2Fjson#'` instead (note the final `#` as hint
+for ebusd to not append defaults).
 The data of the example above is then reformatted to this (note the missing `event.properties.application` part):
 ```json
 {
