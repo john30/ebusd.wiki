@@ -33,8 +33,9 @@ ebusd ... \
 This configuration uses the default topic prefix `ebusd` for publishing the data and `homeassistant` for publishing to
 the HA discovery.
 
-On HA, ebusd itself as well as each circuit detected will appear as device in the `Heating` area (can be changed in the
-integration file [/etc/ebusd/mqtt-hassio.cfg](https://github.com/john30/ebusd/blob/master/contrib/etc/ebusd/mqtt-hassio.cfg)).
+On HA, ebusd itself as well as each circuit detected will appear as device in the `Heating` area. This can be changed
+directly in the integration file [/etc/ebusd/mqtt-hassio.cfg](https://github.com/john30/ebusd/blob/master/contrib/etc/ebusd/mqtt-hassio.cfg))
+or by passing another argument to ebusd like this`--mqttvar="area=My Area"`.
 
 All automatically sent messages (due to e.g. controllers on the bus) as well as all messages with a poll priority will
 feed data to HA.
