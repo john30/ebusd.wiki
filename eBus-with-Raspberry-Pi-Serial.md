@@ -1,3 +1,6 @@
+## Raspberry Pi Serial
+// repository owner comment: this page was contributed by a user, content is not checked/verified
+
 It does seem to be possible to successfully use the Raspberry Pi's primary (PL011) UART to communicate with eBus, at least with my boiler (Vaillant ecoFIT pure).
 
 The issue appears to be that the UART adds 15-18ms latency when transmitting. This doesn't seem to be affected by Linux's `low_latency` option which you can set with `setserial`. I haven't had time to check if this latency brings the protocol out of spec, but it does work reliably with my equipment.

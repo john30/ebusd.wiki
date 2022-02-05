@@ -20,4 +20,4 @@
 * [7. Integrations](7.-Integrations)
 * [eBUS background](eBUS-background)
 * [HowTos](HowTos)
-* [Raspberry Pi Serial](eBus-with-Raspberry-Pi-Serial)
+* [Contributed pages](Contributed)

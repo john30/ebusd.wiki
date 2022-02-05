@@ -36,9 +36,9 @@ The main features of the daemon are:
 ## [Installation](1.-Build-and-install)
 For installing and building ebusd from the sources, see here: [Build and install](1.-Build-and-install)
 
-On FreeBSD ebusd package could be installed from the ports system, see [freshports.org/comms/ebusd/](https://www.freshports.org/comms/ebusd/).
-
 Major releases for Debian i386, amd64, and armhf (Raspberry Pi) will be supplied with installable package files. See the [latest release info](https://github.com/john30/ebusd/releases/latest) for downloading such a package.
+
+For FreeBSD packages, see [freshports.org/comms/ebusd/](https://www.freshports.org/comms/ebusd/).
 
 ## [Running](2.-Run)
 The command line options of ebusd are explained here: [Run](2.-Run)
