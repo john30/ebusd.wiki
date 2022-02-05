@@ -18,9 +18,8 @@ The main features of the daemon are:
  * passively listen to messages sent on the eBUS
  * regularly poll for messages
  * cache all messages
- * scan for bus participants
+ * scan for bus participants and automatically pick matching message configuration files from config web service at ebusd.eu (or alternatively local files)
  * parse messages to human readable values and vice versa via message configuration files
- * automatically pick message configuration files by scan result from the config web service at ebusd.eu (or alternatively local files)
  * automatically check for updates of daemon and configuration files
  * pick preferred language for translatable message configuration parts
  * grab all messages on the eBUS and provide decoding hints
@@ -28,11 +27,13 @@ The main features of the daemon are:
  * capture messages or sent/received bytes to a log file as text
  * dump received bytes to binary files for later playback/analysis
  * listen for [command line client](3.1.-TCP-client-commands) connections on a dedicated TCP port
- * optionally provide rudimentary HTML interface and allow data retrieval as [JSON on HTTP](3.2.-HTTP-client) port
- * optionally format messages and data in JSON on dedicated HTTP port
- * optionally publish received message data to [MQTT topics](3.3.-MQTT-client) and vice versa (if authorized)
- * optional [user authentication](3.1.-TCP-client-commands#auth) via [ACL file](2.-Run#daemon-options) for access to certain messages
-
+ * provide a rudimentary HTML interface
+ * format messages and data in [JSON on dedicated HTTP port](3.2.-HTTP-client)
+ * publish received data to [MQTT topics](3.3.-MQTT-client) and vice versa (if authorized)
+ * announce [message definitions and status by MQTT](MQTT-integration) to e.g. integrate with [Home Assistant](https://www.home-assistant.io/) using [MQTT Discovery](https://www.home-assistant.io/docs/mqtt/discovery/)
+ * support MQTT publish to [Azure IoT hub](https://docs.microsoft.com/en-us/azure/iot-hub/) (see [MQTT integration](MQTT-integration))
+ * [user authentication](3.1.-TCP-client-commands#auth) via [ACL file](2.-Run#daemon-options) for access control to certain messages
+ 
 ## [Installation](1.-Build-and-install)
 For installing and building ebusd from the sources, see here: [Build and install](1.-Build-and-install)
 
