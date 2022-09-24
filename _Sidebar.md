@@ -5,6 +5,7 @@
   * [3.1. TCP client commands](3.1.-TCP-client-commands)
   * [3.2. HTTP client](3.2.-HTTP-client)
   * [3.3. MQTT client](3.3.-MQTT-client)
+  * [3.4. KNX device](3.4.-KNX-device)
 * [4. Configuration](4.-Configuration)
   * [4.1. Message definition](4.1.-Message-definition)
   * [4.2. Defaults](4.2.-Defaults)

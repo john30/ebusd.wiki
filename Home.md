@@ -32,6 +32,7 @@ The main features of the daemon are:
  * publish received data to [MQTT topics](3.3.-MQTT-client) and vice versa (if authorized)
  * announce [message definitions and status by MQTT](MQTT-integration) to e.g. integrate with [Home Assistant](https://www.home-assistant.io/) using [MQTT Discovery](https://www.home-assistant.io/docs/mqtt/discovery/)
  * support MQTT publish to [Azure IoT hub](https://docs.microsoft.com/en-us/azure/iot-hub/) (see [MQTT integration](MQTT-integration))
+ * act as a [KNX device](3.4.-KNX-device) by publishing received data to KNX groups and answer to read/write requests from KNX
  * [user authentication](3.1.-TCP-client-commands#auth) via [ACL file](2.-Run#daemon-options) for access control to certain messages
  
 ## [Installation](1.-Build-and-install)
