@@ -8,7 +8,7 @@ It is known to run fine on regular PC hardware as well as on smaller devices lik
 The main features of the daemon are:
 
  * use one of these device connections:
-   * USB serial
+   * serial (via USB or integrated UART)
    * TCP
    * UDP
    * enhanced ebusd protocol allowing arbitration to be done directly by the hardware, e.g. for recent
@@ -18,10 +18,10 @@ The main features of the daemon are:
  * passively listen to messages sent on the eBUS
  * regularly poll for messages
  * cache all messages
- * scan for bus participants and automatically pick matching message configuration files from config web service at ebusd.eu (or alternatively local files)
- * parse messages to human readable values and vice versa via message configuration files
- * automatically check for updates of daemon and configuration files
- * pick preferred language for translatable message configuration parts
+ * scan for bus participants and automatically pick matching message definition files from config web service at ebusd.eu (or alternatively local files)
+ * parse messages to human readable values and vice versa via message definition files
+ * automatically check for updates of daemon and message definition files
+ * pick preferred language for translatable message definition parts
  * grab all messages on the eBUS and provide decoding hints
  * log messages and problems to a log file
  * capture messages or sent/received bytes to a log file as text

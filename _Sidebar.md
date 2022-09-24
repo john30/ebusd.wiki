@@ -18,6 +18,7 @@
 * [5. Tools](5.-Tools)
 * [6. Hardware](6.-Hardware)
 * [7. Integrations](7.-Integrations)
+  * [MQTT integration](MQTT-integration)
 * [eBUS background](eBUS-background)
 * [HowTos](HowTos)
 * [Contributed pages](Contributed)
