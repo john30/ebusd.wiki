@@ -44,6 +44,7 @@ When appending `|^w` to the `filter-direction` in the integration file, some wri
 to HA. This is not enabled by default, as the values are really changed at once when playing around with them in the HA
 UI, so use with care.
 
+When using [HA supervisor](https://www.home-assistant.io/integrations/hassio/), [this ebusd HA Addon](https://github.com/LukasGrebe/ha-addons) might ease the setup.
 
 ### [Azure IoT hub](https://docs.microsoft.com/en-us/azure/iot-hub/)
 Unfortunately, IoT hub does not support dynamic, message-based configuration of devices.
