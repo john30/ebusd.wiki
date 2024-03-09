@@ -12,7 +12,8 @@ The main features of the daemon are:
    * TCP
    * UDP
    * enhanced ebusd protocol allowing arbitration to be done directly by the hardware, e.g. for recent
-     * [ebus adapter](https://adapter.ebusd.eu/), or
+     * [eBUS Adapter Shield](https://adapter.ebusd.eu/v5/),
+     * [adapter v3.1](https://adapter.ebusd.eu/v31)/[v3.0](https://adapter.ebusd.eu/v3), or
      * [ebusd-esp firmware](https://github.com/john30/ebusd-esp/)
  * actively send messages to and receive answers from the eBUS
  * passively listen to messages sent on the eBUS
@@ -24,6 +25,7 @@ The main features of the daemon are:
  * automatically check for updates of daemon and message definition files
  * pick preferred language for translatable message definition parts
  * grab all messages on the eBUS and provide decoding hints
+ * send arbitrary messages from hex input or inject those
  * log messages and problems to a log file
  * capture messages or sent/received bytes to a log file as text
  * dump received bytes to binary files for later playback/analysis
