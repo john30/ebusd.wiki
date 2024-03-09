@@ -16,6 +16,7 @@ The main features of the daemon are:
      * [ebusd-esp firmware](https://github.com/john30/ebusd-esp/)
  * actively send messages to and receive answers from the eBUS
  * passively listen to messages sent on the eBUS
+ * answer to messages received from the eBUS
  * regularly poll for messages
  * cache all messages
  * scan for bus participants and automatically pick matching message definition files from config web service at ebusd.eu (or alternatively local files)
