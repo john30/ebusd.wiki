@@ -18,6 +18,7 @@
   * [4.9. Instructions](4.9.-Instructions)
 * [5. Tools](5.-Tools)
 * [6. Hardware](6.-Hardware)
+  * [Legacy hardware](Legacy-hardware)
 * [7. Integrations](7.-Integrations)
   * [MQTT integration](MQTT-integration)
 * [eBUS background](eBUS-background)

@@ -16,12 +16,12 @@ Currently, the following integration configurations are distributed with ebusd:
   for new integrations.
 
 * [/etc/ebusd/mqtt-hassio.cfg](https://github.com/john30/ebusd/blob/master/contrib/etc/ebusd/mqtt-hassio.cfg)  
-  This is the integration for the [Home Assistant MQTT Discovery](https://www.home-assistant.io/docs/mqtt/discovery/)
+  This is the integration for the [Home Assistant MQTT Discovery](https://www.home-assistant.io/integrations/mqtt#mqtt-discovery)
   feature that allows feeding devices and entities automatically to HA. See below for details.
 
 
 ### [Home Assistant](https://www.home-assistant.io/)
-In order to use the [Home Assistant MQTT Discovery](https://www.home-assistant.io/docs/mqtt/discovery/) integration,
+In order to use the [Home Assistant MQTT Discovery](https://www.home-assistant.io/integrations/mqtt#mqtt-discovery) integration,
 ebusd needs to be run with the following additional arguments (replace `<BROKERHOST>` with the host name of the broker):
 ```bash
 ebusd ... \
@@ -44,6 +44,7 @@ When appending `|^w` to the `filter-direction` in the integration file, some wri
 to HA. This is not enabled by default, as the values are really changed at once when playing around with them in the HA
 UI, so use with care.
 
+When using [HA supervisor](https://www.home-assistant.io/integrations/hassio/), [this ebusd HA Addon](https://github.com/LukasGrebe/ha-addons) might ease the setup.
 
 ### [Azure IoT hub](https://docs.microsoft.com/en-us/azure/iot-hub/)
 Unfortunately, IoT hub does not support dynamic, message-based configuration of devices.
