@@ -27,7 +27,7 @@ FTDI driver for MacOS provides ability to change different settings, including l
 
 
 ## Adjusting the potentiometer
-For all but the recommended [eBUS Adapter Version 3.0](https://adapter.ebusd.eu/) and [eBUS Adapter Version 2.0/2.1/2.2](https://adapter.ebusd.eu/v2) interfaces, a potentiometer on the adapter has to be adjusted to the current environment (i.e. voltage, cable length, etc.) in order for the hardware interface to work correctly.
+For all but the recommended [eBUS Adapters](https://adapter.ebusd.eu/), a potentiometer on the adapter has to be adjusted to the current environment (i.e. voltage, cable length, etc.) in order for the hardware interface to work correctly.
 
 ebusd can be used to support this adjustment by starting it without any CSVs in raw mode in foreground, e.g. like this (after stopping ebusd if it is already running as daemon, i.e. `service ebusd stop`):
 
